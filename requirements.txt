@@ -1,0 +1,14 @@
+opencv-python==4.8.1.78
+tensorflow==2.11.0
+numpy==1.21.6
+Pillow==9.5.0
+fastapi==0.95.2
+uvicorn==0.22.0
+jinja2==3.1.4
+python-multipart==0.0.8
+#rmdir /s /q waste-env
+#"C:\Users\ASUS\AppData\Local\Programs\Python\Python39\python.exe" -m venv waste-env
+#waste-env\Scripts\activate
+#python --version
+#python -m pip install --upgrade pip
+#uvicorn app:app --reload
